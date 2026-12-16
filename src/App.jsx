@@ -5,6 +5,7 @@ import CustomCursor from './components/CustomCursor'
 import HomePage from './pages/HomePage'
 import AboutPage from './pages/AboutPage'
 import ContactPage from './pages/ContactPage'
+import BlogPage from './pages/BlogPage'
 import BlaSolProjectPage from './pages/BlaSolProjectPage'
 import BotanicalGardenProjectPage from './pages/BotanicalGardenProjectPage'
 import HiddenWorkshopsProjectPage from './pages/HiddenWorkshopsProjectPage'
@@ -12,6 +13,7 @@ import HiddenWorkshopsProjectPage from './pages/HiddenWorkshopsProjectPage'
 const ROUTED_PAGES = {
   about: AboutPage,
   contact: ContactPage,
+  blog: BlogPage,
   'project-bla-sol': BlaSolProjectPage,
   'project-botanical-garden': BotanicalGardenProjectPage,
   'project-hidden-workshops': HiddenWorkshopsProjectPage,
@@ -21,6 +23,7 @@ function getPageFromHash() {
   const hash = window.location.hash
   if (hash === '#about') return 'about'
   if (hash === '#contact') return 'contact'
+  if (hash === '#blog') return 'blog'
   if (hash === '#project-bla-sol') return 'project-bla-sol'
   if (hash === '#project-botanical-garden') return 'project-botanical-garden'
   if (hash === '#project-hidden-workshops') return 'project-hidden-workshops'

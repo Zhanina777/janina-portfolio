@@ -163,6 +163,18 @@ h2, h3, p { font-weight: normal; }
 .contact-page .contact-links { gap: 16px; font-size: clamp(17px, 1.8vw, 24px); }
 .contact-page .copyright { position: absolute; bottom: 24px; left: clamp(30px, 11vw, 132px); text-align: left; opacity: .7; }
 
+.blog-page { min-height: calc(100svh - 100px); padding: 82px clamp(24px, 8vw, 112px) 72px; background: var(--paper); }
+.blog-page-header { max-width: 760px; margin: 0 auto 48px; text-align: center; }
+.blog-page-eyebrow { margin: 0 0 14px; color: var(--muted); font-family: var(--body-font); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
+.blog-page-header h1 { margin: 0 auto 20px; font-size: clamp(38px, 5.4vw, 68px); font-weight: normal; line-height: 1; }
+.blog-page-intro { max-width: 590px; margin: 0 auto; color: var(--muted); font-family: var(--body-font); font-size: clamp(15px, 1.5vw, 18px); line-height: 1.6; }
+.blog-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: min(100%, 1080px); margin: 0 auto; }
+.blog-column { min-height: 250px; padding: clamp(24px, 4vw, 44px); border: 1px solid rgba(82, 24, 44, .2); background: rgba(255, 255, 255, .36); }
+.blog-column-number { margin: 0 0 30px; color: var(--muted); font-family: var(--body-font); font-size: 12px; letter-spacing: .12em; }
+.blog-column h2 { margin: 0 0 16px; font-size: clamp(25px, 3vw, 36px); font-weight: normal; line-height: 1.1; }
+.blog-column > p:last-child { max-width: 440px; margin: 0; color: var(--muted); font-family: var(--body-font); font-size: 15px; line-height: 1.65; }
+.blog-contact-link { display: block; width: fit-content; margin: 38px auto 0; font-size: 18px; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+
 .about-reference { background: var(--paper); }
 .about-reference-intro { display: flex; align-items: flex-start; justify-content: center; gap: clamp(50px, 8vw, 110px); min-height: 620px; padding: 90px clamp(30px, 11vw, 132px) 90px; }
 .about-reference-copy { width: min(400px, 38vw); padding-top: 8px; }
@@ -366,6 +378,12 @@ h2, h3, p { font-weight: normal; }
   .contact-page .contact-links { align-items: center; }
   .contact-page .contact-links a { justify-content: center; }
   .contact-page .copyright { bottom: 16px; left: 24px; text-align: left; }
+  .blog-page { min-height: calc(100svh - 52px); padding: 58px 24px 48px; }
+  .blog-page-header { margin-bottom: 32px; }
+  .blog-columns { grid-template-columns: 1fr; gap: 16px; }
+  .blog-column { min-height: 0; padding: 24px; }
+  .blog-column-number { margin-bottom: 20px; }
+  .blog-contact-link { margin-top: 28px; }
   .about-reference-intro { flex-direction: column; align-items: center; gap: 32px; min-height: auto; padding: 68px 24px 64px; }
   .about-reference-copy { width: 100%; max-width: 330px; padding-top: 0; }
   .about-reference-copy h1 { margin-bottom: 25px; font-size: 38px; }
